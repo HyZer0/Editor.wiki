@@ -1,4 +1,6 @@
 ; テキストエディタ色設定 Ver3<br>
+設定 > タイプ別設定 > カラー > インポート <br>
+
 
 [SakuraColor]<br>
 C[BRC]=0,1,f2f8f8,a6e22e,0<br>
